@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Azul Ximena ❤️</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+            color: #fb6f92;
+        }
+        /* Corazones flotando de fondo */
+        .bg-heart {
+            position: absolute;
+            font-size: 24px;
+            animation: float 6s infinite linear;
+            opacity: 0.6;
+            bottom: -50px;
+        }
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0.6; }
+            100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+        }
+        .container {
+            text-align: center;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(251, 111, 146, 0.2);
+            backdrop-filter: blur(5px);
+            border: 2px solid #ffe5ec;
+            max-width: 90%;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+        }
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #ff8fab;
+        }
+        /* Botón de Corazón Latiente */
+        .heart-btn {
+            background: none;
+            border: none;
+            font-size: 80px;
+            cursor: pointer;
+            display: inline-block;
+            animation: heartbeat 1.2s infinite;
+            transition: transform 0.3s ease;
+            outline: none;
+        }
+        .heart-btn:hover {
+            transform: scale(1.15);
+        }
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            20% { transform: scale(1.1); }
+            40% { transform: scale(1); }
+            60% { transform: scale(1.15); }
+            80% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-heart" style="left: 10%; animation-delay: 0s;">❤️</div>
+    <div class="bg-heart" style="left: 25%; animation-delay: 2s; font-size: 35px;">💖</div>
+    <div class="bg-heart" style="left: 55%; animation-delay: 1s;">💝</div>
+    <div class="bg-heart" style="left: 70%; animation-delay: 4s; font-size: 40px;">❤️</div>
+    <div class="bg-heart" style="left: 85%; animation-delay: 3s;">💕</div>
+
+    <div class="container">
+        <h1>¡Hola, Azul Ximena!</h1>
+        <p>Presiona aquí abajo...</p>
+        <a href="pantalla2.html">
+            <button class="heart-btn">❤️</button>
+        </a>
+    </div>
+
+</body>
+</html>

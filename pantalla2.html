@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para la más linda 🌻</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #fefae0, #f9e2af);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+            color: #bc6c25;
+        }
+        /* Girasoles y abejas flotando de fondo */
+        .bg-flower {
+            position: absolute;
+            font-size: 30px;
+            animation: floatUp 8s infinite linear;
+            opacity: 0.7;
+            bottom: -60px;
+        }
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-110vh) rotate(180deg); }
+        }
+        .container {
+            text-align: center;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 50px 30px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(188, 108, 37, 0.15);
+            border: 3px dashed #dda15e;
+            max-width: 90%;
+            width: 500px;
+        }
+        .girasol-principal {
+            font-size: 70px;
+            margin-bottom: 20px;
+            animation: spin 10s infinite linear;
+            display: inline-block;
+        }
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+        /* Contenedor del letrero móvil */
+        .marquee-container {
+            width: 100%;
+            overflow: hidden;
+            background: #dda15e;
+            color: white;
+            padding: 15px 0;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+        }
+        /* El letrero que se mueve solo */
+        .marquee-text {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: 1.3rem;
+            font-weight: bold;
+            animation: marquee 10s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translate3d(100%, 0, 0); }
+            100% { transform: translate3d(-100%, 0, 0); }
+        }
+        .back-link {
+            color: #606c38;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+        .back-link:hover {
+            color: #283618;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-flower" style="left: 8%; animation-delay: 0s;">🌻</div>
+    <div class="bg-flower" style="left: 23%; animation-delay: 3s; font-size: 40px;">🌻</div>
+    <div class="bg-flower" style="left: 45%; animation-delay: 1.5s;">🐝</div>
+    <div class="bg-flower" style="left: 65%; animation-delay: 5s; font-size: 45px;">🌻</div>
+    <div class="bg-flower" style="left: 82%; animation-delay: 2.5s;">🌻</div>
+    <div class="bg-flower" style="left: 92%; animation-delay: 0.5s;">🐝</div>
+
+    <div class="container">
+        <div class="girasol-principal">🌻</div>
+        
+        <div class="marquee-container">
+            <div class="marquee-text">
+                ✨ Tienes los ojos más lindos, Azul. Te quiero. ✨
+            </div>
+        </div>
+
+        <p style="margin-bottom: 20px; font-size: 1.1rem;">Espero que esto te saque una sonrisa hoy. ☀️</p>
+        <a href="index.html" class="back-link">← Regresar</a>
+    </div>
+
+</body>
+</html>
